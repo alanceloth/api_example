@@ -1,0 +1,29 @@
+# Exclude local/dev files from Docker build context
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.python-version
+
+# Git and VCS
+.git
+.gitignore
+
+# IDE/editor
+.vscode
+.idea
+
+# OS files
+.DS_Store
+
+# Tests and caches
+.pytest_cache
+.mypy_cache
+.coverage
+htmlcov
+
+# Env files
+.env
+.env.*
